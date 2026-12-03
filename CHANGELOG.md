@@ -12,6 +12,11 @@
 - Tab completes `/fslog` (debug builds) in the chat box when Gilded is installed; it takes no words, so a Tab on it prints its usage line. Retail and Forever alike.
 - Orgrimmar and Stormwind portals to the Caverns of Time during WoW's Anniversary (Nov 17–Dec 8).
 
+## 1.5.1
+
+### Changes
+- Support Patch 12.1.7: the TOC also lists interface 120107.
+
 ## 1.5.0
 
 ### New Features
