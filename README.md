@@ -9,7 +9,7 @@ It provides the runtime logic used to compute travel paths between map locations
 * Pathfinding between two explicit map positions
 * Navigation from the player's current location to a target
 * Travel graph evaluation across routes such as direct travel, flight paths, portals, boats, zeppelins, items, and spells
-* Cross-flavor support for Retail and Classic clients
+* Cross-flavor support for Retail, Classic and WoW Forever clients
 
 ### Public API
 
